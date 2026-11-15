@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 344" width="640" height="344" role="img" aria-labelledby="t d">
+<title id="t">FromTheLake Local AI Lab plan</title>
+<desc id="d">One goal of approximately 23,000 euro, built in three steps: foundation, graphics card, finishing touches. The first milestone of 5,000 euro is part of the goal. Funding progress is not yet reconciled; no progress is shown.</desc>
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#21262d"/><line x1="0" y1="0" x2="0" y2="10" stroke="#30363d" stroke-width="4"/></pattern></defs>
+<rect x="1" y="1" width="638" height="342" rx="14" fill="#161b22" stroke="#3d444d" stroke-width="2"/>
+<text x="40" y="50" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e6edf3">Local AI Lab</text>
+<text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#9198a1">One goal, built step by step. Planning targets, not quotes.</text>
+<text x="161.7" y="118" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#4493f8" text-anchor="middle">€5,000</text>
+<text x="600" y="118" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="end">≈ €23,000</text>
+<rect x="40" y="130" width="560" height="26" rx="13" fill="url(#h)" stroke="#3d444d" stroke-width="2"/>
+<line x1="161.7" y1="124" x2="161.7" y2="162" stroke="#4493f8" stroke-width="4" stroke-linecap="round"/>
+<text x="161.7" y="184" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#9198a1" text-anchor="middle">first milestone</text>
+<text x="600" y="184" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#9198a1" text-anchor="end">complete setup</text>
+<rect x="40" y="206" width="176" height="58" rx="10" fill="#0d1117" stroke="#3d444d" stroke-width="2"/>
+<text x="128.0" y="230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1" text-anchor="middle">Step 1</text>
+<text x="128.0" y="252" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Foundation</text>
+<rect x="232" y="206" width="176" height="58" rx="10" fill="#0d1117" stroke="#3d444d" stroke-width="2"/>
+<text x="320.0" y="230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1" text-anchor="middle">Step 2</text>
+<text x="320.0" y="252" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Graphics card</text>
+<rect x="424" y="206" width="176" height="58" rx="10" fill="#0d1117" stroke="#3d444d" stroke-width="2"/>
+<text x="512.0" y="230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#9198a1" text-anchor="middle">Step 3</text>
+<text x="512.0" y="252" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="middle">Finishing touches</text>
+<text x="40" y="306" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#e6edf3">Progress not yet reconciled.</text>
+</svg>
