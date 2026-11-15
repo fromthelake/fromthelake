@@ -24,4 +24,4 @@ Support goes to me personally and to my open-source work in general; it does not
 Contributions of any size are welcome and entirely optional, and they don't buy features, priority or other
 benefits: [Ko-fi](https://ko-fi.com/fromthelake) · [GitHub Sponsors](https://github.com/sponsors/fromthelake)
 
-Hardware donations are welcome too, by the way. A spare graphics card would feel very at home here. 😄
+Hardware donations are welcome too, by the way. A spare graphics card (a 5090 or an RTX PRO) would feel very at home here. 😄
